@@ -1,0 +1,6 @@
+{
+  "name": "TripSaathi – Smart Travel & Local Experience Planner",
+  "description": "Discover. Plan. Explore. A smart Indian travel discovery, personalized itinerary generator, and budget planning platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
